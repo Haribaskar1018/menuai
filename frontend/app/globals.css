@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/*
+  MenuAI design tokens.
+  Palette is a warm, spice-toned dark theme — deliberately not pure black,
+  and not a generic "dark mode" gray. Each color has one specific job;
+  none of them are used interchangeably.
+*/
+:root {
+  /* Backgrounds & text */
+  --color-char: #161311;      /* warm near-black background */
+  --color-ivory: #ede6da;     /* warm off-white text */
+
+  /* Primary accent — turmeric/ochre, spice-market gold */
+  --color-turmeric: #c9812f;
+
+  /* CTA accent — brick red, used sparingly (publish, primary actions) */
+  --color-brick: #8c3b2e;
+
+  /* Confidence indicators — used ONLY for auto-approved / needs-review states */
+  --color-sage: #6b7a5e;      /* auto-approved */
+  --color-maroon: #5c1a1a;    /* needs review */
+
+  /* Font variables, set in layout.tsx via next/font */
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-work-sans);
+  --font-tamil: var(--font-noto-tamil);
+  --font-devanagari: var(--font-noto-devanagari);
+}
+
+body {
+  background-color: var(--color-char);
+  color: var(--color-ivory);
+  font-family: var(--font-body), sans-serif;
+}
+
+/* Utility classes for the design tokens above, so components can use
+   plain class names instead of repeating raw hex values everywhere */
+.font-display {
+  font-family: var(--font-display), serif;
+}
+
+.font-tamil {
+  font-family: var(--font-tamil), serif;
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari), serif;
+}
+
+.text-turmeric {
+  color: var(--color-turmeric);
+}
+
+.bg-turmeric {
+  background-color: var(--color-turmeric);
+}
+
+.bg-brick {
+  background-color: var(--color-brick);
+}
+
+.text-sage {
+  color: var(--color-sage);
+}
+
+.text-maroon {
+  color: var(--color-maroon);
+}
+
+.border-hairline {
+  border-color: color-mix(in srgb, var(--color-ivory) 20%, transparent);
+}

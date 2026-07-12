@@ -1,0 +1,42 @@
+{
+  "briyani.webp": {
+    "name": "Mutton Biryani",
+    "price_band_inr": [100, 400],
+    "allergens": ["dairy"]
+  },
+  "butterchicken.webp": {
+    "name": "Butter Chicken",
+    "price_band_inr": [200, 400],
+    "allergens": ["dairy", "nuts"]
+  },
+  "dal-makhani-makhni-north-indian-260nw-2112038774.webp": {
+    "name": "Dal Makhani",
+    "price_band_inr": [250, 300],
+    "allergens": ["dairy"]
+  },
+  "gulab-jamun-delicious-indian-dessert.webp": {
+    "name": "Gulab Jamun",
+    "price_band_inr": [100, 180],
+    "allergens": ["dairy", "gluten"]
+  },
+  "jalebi.webp": {
+    "name": "Jalebi",
+    "price_band_inr": [20, 100],
+    "allergens": ["gluten"]
+  },
+  "nan.webp": {
+    "name": "Naan",
+    "price_band_inr": [40, 80],
+    "allergens": ["gluten", "dairy"]
+  },
+  "palak.webp": {
+    "name": "Palak Paneer",
+    "price_band_inr": [200, 250],
+    "allergens": ["dairy"]
+  },
+  "tandoori-chicken-served-cilantro-onion-260nw-2274951333.webp": {
+    "name": "Tandoori Chicken",
+    "price_band_inr": [300, 350],
+    "allergens": ["dairy"]
+  }
+}

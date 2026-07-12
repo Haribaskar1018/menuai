@@ -1,0 +1,9 @@
+pydantic>=2.0
+google-genai
+groq
+pytest
+fastapi
+uvicorn
+supabase
+python-multipart
+python-dotenv

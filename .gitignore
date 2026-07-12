@@ -1,0 +1,13 @@
+# Secrets — never commit this
+.env
+
+# Virtual environment — never commit this
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Eval artifacts — your own test data/results, not meant for the public repo
+eval_photos/
+batch_results.json
