@@ -18,12 +18,11 @@ app = FastAPI(title="MenuAI API")
 # In production, replace "*" with your actual deployed frontend URL.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=["http://localhost:3000", "https://menuai-snowy.vercel.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 app.include_router(dishes.router)
 app.include_router(menu.router)
 
