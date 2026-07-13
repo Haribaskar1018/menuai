@@ -1,4 +1,8 @@
 # MenuAI
+**Live demo:** https://menuai-snowy.vercel.app
+**API docs:** https://menuai-api.onrender.com/docs
+
+*Note: the backend is on Render's free tier and spins down after 15 minutes of inactivity — the first request after a period of inactivity may take 30-50 seconds to respond.*
 
 A photo of a dish in, a complete structured menu entry out — generated and cross-checked by two independent vision models, then published through a real admin dashboard and a customer-facing public menu.
 
