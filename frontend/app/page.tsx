@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 
 // Hardcoded for now — once login exists, this comes from the logged-in owner's session
 const RESTAURANT_ID = "11451f95-0e46-4699-b051-b6314570acd8";
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = process.env.NEXT_PUBLIC_API_BASE || "http://127.0.0.1:8000";
 
 type DishResult = {
   name: string;
